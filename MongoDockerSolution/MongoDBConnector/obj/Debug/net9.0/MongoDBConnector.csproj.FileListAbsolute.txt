@@ -1,0 +1,11 @@
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/bin/Debug/net9.0/MongoDBConnector.deps.json
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/bin/Debug/net9.0/MongoDBConnector.dll
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/bin/Debug/net9.0/MongoDBConnector.pdb
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/obj/Debug/net9.0/MongoDBConnector.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/obj/Debug/net9.0/MongoDBConnector.AssemblyInfoInputs.cache
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/obj/Debug/net9.0/MongoDBConnector.AssemblyInfo.cs
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/obj/Debug/net9.0/MongoDBConnector.csproj.CoreCompileInputs.cache
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/obj/Debug/net9.0/MongoDBConnector.dll
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/obj/Debug/net9.0/refint/MongoDBConnector.dll
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/obj/Debug/net9.0/MongoDBConnector.pdb
+/Users/alhajikargbo/Documents/assign5/MongoDockerSolution/MongoDBConnector/obj/Debug/net9.0/ref/MongoDBConnector.dll
